@@ -1,0 +1,102 @@
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: slategray;
+}
+#home{
+    background-color: rgb(122, 153, 90);
+    margin-left: -10x;
+    margin-right: -10x;
+    height: 220px;
+}
+
+.profile_name{
+    background-color: thistle;
+    width: 300px;
+    margin-top:20px;
+    margin-left:20px;
+    float:left;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 10px;
+    padding-left: 20px;
+    color: mediumblue;
+
+}
+.contact_info {
+    font-size: 15px;
+    font-style: italic;
+    display:flex;
+    align-items: center;
+    flex-direction: row;
+}
+.contact_info{
+    width: 25px;
+    margin-right: 10px;
+}
+.topdiv{
+    float: right;
+    padding-right: 20px;
+ 
+}
+#proflie_images{
+    width: 500px;
+}
+.topmenu{
+    color: bisque;
+    font-size: 20px;
+
+}
+#about-me{
+    display: flex;
+
+}
+#about-me h1{
+    font-size: 65px;
+    color:chocolate
+}
+  #about-me p{
+    color:darkgreen;
+    font-size: 20px;
+    padding-right: 20px;
+    text-align: justify;
+  }
+  h2{
+    font-size: 40px;
+    color:darkslategrey;
+    margin-left: 20px;
+  }
+  .allskills{
+    display: flex;
+  }
+  .skill{
+    border: 1px solid;
+    margin: 20px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8pz;
+  }
+  .skill img{
+    heighit: 200px;
+  }
+  #projects-container hr{
+    width: 75%;
+    border: 1px solid lemonchiffon;
+  }
+  .project-card li{
+    color: grey
+  }
+  #all_recommendations{
+    display: flex;
+  }
+  .rec{
+     margin: 20px;
+     border: 1px solid rgb(181, 70, 70);
+     padding: 10px;
+     border-radius: 8px;
+     font-style: italic;
+     flex: 1;
+  }
+  .rec span{
+    color: lightgray;
+    font-size: 30px;
+  }
